@@ -20,6 +20,7 @@ Standard "no-code AI chatbots" break in real-world operations. This architecture
 ---
 
 ## System Architecture
+![Workflow Canvas](assets/workflow-canvas.png)
 
 ```text
 [Evolution API v2 Webhook (messages.upsert)]
@@ -52,5 +53,5 @@ Standard "no-code AI chatbots" break in real-world operations. This architecture
 
 ## Repository Structure
 
-- `src/menu-state-parser.js` — Sanitized state-machine & payload normalization logic
+- `src/state-machine-pattern.js` — Sanitized state-machine & payload normalization logic
 - `assets/workflow-canvas.png` — Full n8n production node topology
